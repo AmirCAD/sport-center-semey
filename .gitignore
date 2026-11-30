@@ -1,0 +1,4 @@
+__pycache__/
+*.blend1
+# local PNG renders keep file paths in their metadata; the JPG copies are published
+house/renders/*.png
